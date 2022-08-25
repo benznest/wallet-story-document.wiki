@@ -1,6 +1,177 @@
 # Changelog
 รายการสรุปการเปลี่ยนอัพเดทในแต่ละเวอร์ชันของ Wallet Story
 
+9.0.1217 Aug 2022
+- Add display unpaid debt in summary.
+
+9.0.119 Aug 2022
+- Debt unpaid option for display on calendar overview.
+
+- Add default date debt payment option with debt created.
+
+- Add weekly income-expense in the Overview block.
+
+- Add the debt name option using the bank-account name.
+
+- Number format display setting.
+
+- Fixed bug deleted data in the account.
+
+9.0.97 Aug 2022
+- Fixed bugs for backup file suggestions.
+
+- Fixed bug theme display.
+
+9.0.76 Aug 2022
+- Fixed bugs sign-in and data-sync.
+
+9.0.54 Aug 2022
+- Fixed bug credit card statement display.
+
+- Fixed bug category sorting.
+
+9.0.02 Aug 2022
+- Debt installment date.
+
+- Unpaid debt in the calendar.
+
+- Improve daily detail in the calendar.
+
+- Sortable credit cards.
+
+
+- All account overview list.
+
+- Fixed bugs debts complete display.
+
+- Fixed bugs in tags google sheet exported.
+
+- Fixed bugs in scheduled transactions.
+
+more
+8.10.125 Jul 2022
+- Monthly credit-card summary.
+
+
+- Yearly credit-card summary.
+
+8.9.721 Jul 2022
+- Improve transfer across accounts and currency.
+
+- Fixed bug category display.
+
+8.9.313 Jul 2022
+- Fixed bug sub-category summary.
+
+8.9.112 Jul 2022
+- Cash movement.
+
+- Daily sub-category summary.
+
+- Weekly sub-category summary.
+
+- Monthly sub-category summary.
+
+- Yearly sub-category summary.
+
+## 8.8.2 - 3 Jul 2022
+### Added
+* สามารถค้นหาไอคอนได้
+* สามารถแก้ไขไอคอนหนี้สิน
+* สามารถแก้ไขไอคอนรายรับค้างรับ
+
+### Improved
+* ปรับปรุงหน้าสรุปรองรับ วันนี้/เดือนนี้/ปีนี้
+* ปรับปรุงตารางสรุปหมวดหมุ่
+
+## 8.7.1 - 20 Jun 2022
+### Added
+* สามารถส่งออกสรุปรายสัปดาห์
+
+## 8.7.0 - 17 Jun 2022
+### Added
+* สามารถส่งออกข้อมูลไปยัง Google Sheet
+
+### Improved
+* ปรับปรุงหน้ารายละเอียดของร้านค้า
+
+### Fixed
+* แก้ไขบัคตารางสรุปหมวดหมู่
+
+## 8.6.13 - 14 Jun 2022
+* แก้ไขบัคสรุปรายวัน
+
+## 8.6.12 - 12 Jun 2022
+### Improved
+* แก้ไขการแสดงงบประมาณ รายวัน/รายเดือน/รายปี
+
+### Fixed
+* แก้ไขบัคการโอนระหว่างบัญชี
+* แก้ไขบัคการกรองรายการด้วยบัตรเครดิต
+
+## 8.6.9 - 10 Jun 2022
+### Added
+* สามารถส่งออกสรุปรายปี
+* สามารถส่งออกสรุปรายเดือน
+* เพิ่มแสดงจำนวนทั้งหมดหลังกรองรายการ
+
+### Improved
+* ปรับปรุงตัวเลือกวันที่
+
+### Fixed
+* แก้ไขบัคแสดงผลรายสัปดาห์
+* แก้ไขบัคการแสดงบัตรเครดิต
+
+## 8.6.7 - 8 Jun 2022
+### Improved
+* ปรับปรุงตัวเลือกวันที่
+
+## 8.6.5 - 7 Jun 2022
+### Fixed
+* แก้ไขบัคการเลือกวันที่
+
+## 8.6.2 - 7 Jun 2022
+### Added
+* ตัวกรองรายการ
+
+### Fixed
+* แก้ไขบัคการแสดงไอคอน
+
+## 8.5.12 - 4 Jun 2022
+### Fixed
+* แก้ไขบัคการเลือกวันที่
+
+## 8.5.11 - 4 Jun 2022
+### Fixed
+* แก้ไขบัคการตรวจสอบ Data-sync subscription
+
+## 8.5.10 - 3 Jun 2022
+### Fixed
+* แก้ไขบัคการปรับแต่งวันทำซ้ำ
+
+## 8.5.9 - 2 Jun 2022
+### Fixed
+* แก้ไขบัคสรุปแท็ก
+* แก้ไขบัคลบรายการรายวัน
+
+## 8.5.5 - 1 Jun 2022
+### Added
+* โหมด Lite
+* รายการประจำและรายการในกำหนดการรองรับบัตรเครดิต
+* สามารถปรับปรุงวันทำซ้ำได้'
+
+### Fixed
+* แก้ไขการแสดงผลแผนภูมิใหน้าสรุป
+* แก้ไขบัคเงินสดผิดขณะ sync
+
+## 8.5.3 - 27 May 2022
+### Added
+* สามารถส่งออกข้อมูลสินทรัพย์ ไฟล์ excel.
+* สามารถส่งออกข้อมูลผู้คน ไฟล์ excel.
+
+### Fixed
+* แก้ไขบัคการเลือกรูป
+
 ## v.8.2.9 - 28 Apr 2022
 ### Fixed
 * แก้ไขบัคการแสดงรายการหลังจากสลับบัญชี ใน iPad
