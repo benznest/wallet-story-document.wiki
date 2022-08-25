@@ -1,78 +1,88 @@
 # Changelog
 รายการสรุปการเปลี่ยนอัพเดทในแต่ละเวอร์ชันของ Wallet Story
 
-9.0.1217 Aug 2022
-- Add display unpaid debt in summary.
+## 9.1.4  - 25 Aug 2022
+### Added
+* เพิ่มการรองรับข้อมูลงบประมาณ รายวัน/รายเดือน/รายปี ในไฟล์สำรองข้อมูล
+* เพิ่มปฏิทินรองรับรายรับค้างรับ
+* เพิ่มตัวเลือกกรองแท็กและผู้คนด้วย คำสั่ง และ/หรือ
+* เพิ่มการแสดงผลบัตรเครดิตในงวดของหนี้สิน
+* เพิ่มให้รายรับค้างรับรองรับการแสดงผลแผนภูมิต่างๆ
+* เพิ่มรายรับค้างรับรองรับการแสดงในสรุปรายเดือนและสรุปหมวดหมู่
+* เพิ่มการรองรับวันประจำงวดในรายรับค้างรับ
+* เพิ่มรองรองรับวันที่ 29-30 ในวันสรุปยอด
+* เพิ่มรองรับวันเริ่มต้นปฏิทินเป็นวันเสาร์
 
-9.0.119 Aug 2022
-- Debt unpaid option for display on calendar overview.
+### Improved
+* ปรับปรุงหน้ารายการของฉันรองรับการแสดงหนี้สินและรายรับค้างรับ
+* ปรับปรุงระบบเงินสด
 
-- Add default date debt payment option with debt created.
+### Fixed
+* แก้ไขบัคการคืนค่าของหนี้สินและรายรับค้างรับหลังจากแก้ไขจำนวนเงิน
 
-- Add weekly income-expense in the Overview block.
+## 9.0.12  - 17 Aug 2022
+### Added
+* เพิ่มการแสดงผลหนี้สินในหน้าสรุป
 
-- Add the debt name option using the bank-account name.
+## 9.0.1 - 19 Aug 2022
+### Added
+* เพิ่มตัวเลือกการแสดงหนี้สินในปฏิทิน
+* เพิ่มตัวเลือกค่าเริ่มต้นวันที่ชำระเงินขอหนี้สินเป็นวันสร้างหนี้
+* เพิ่มสรุปรายสัปดาห์รายรับรายจ่ายในหน้าภาพรวม
+* เพิ่มแนะนำชื่อบัญชีธนาคารในหน้าสร้างหนี้สิน
+* เพิ่มตั้งค่ารูปแบบการแสดงผลจำนวนเงิน
 
-- Number format display setting.
+### Fixed
+* แก้ไขบัคการลบข้อมูล
 
-- Fixed bug deleted data in the account.
+## 9.0.9 - 7 Aug 2022
+### Fixed
+* แก้ไขบัคการแนะนำสำรองข้อมูล
+* แก้ไขบัคการแสดงธีม
 
-9.0.97 Aug 2022
-- Fixed bugs for backup file suggestions.
+## 9.0.7 - 6 Aug 2022
+### Fixed
+* แก้ไขบัคการเข้าสู่ระบบและ Data-sync
 
-- Fixed bug theme display.
+## 9.0.5 - 4 Aug 2022
+### Fixed
+* แก้ไขบัคการแสดงรายการสรุปยอด
+* แก้ไขบัคการจัดเรียงหมวดหมู่
 
-9.0.76 Aug 2022
-- Fixed bugs sign-in and data-sync.
+## 9.0.0 - 2 Aug 2022
+### Added
+* รองรับวันที่ของงวดในหนี้สิน
+* เพิ่มการแสดงผลหนี้สินในปฏิทิน
+* ปรับปรุงการแสดงรายการในปฏิทิน
+* สามารถจัดเรียงบัตรเครดิต
+* เพิ่มการแสดงผลภาพรวมทุกบัญชี
 
-9.0.54 Aug 2022
-- Fixed bug credit card statement display.
-
-- Fixed bug category sorting.
-
-9.0.02 Aug 2022
-- Debt installment date.
-
-- Unpaid debt in the calendar.
-
-- Improve daily detail in the calendar.
-
-- Sortable credit cards.
-
-
-- All account overview list.
-
-- Fixed bugs debts complete display.
-
-- Fixed bugs in tags google sheet exported.
-
-- Fixed bugs in scheduled transactions.
-
-more
-8.10.125 Jul 2022
-- Monthly credit-card summary.
+### Fixed
+* แก้ไขบัคการแสดงหนี้สินเสร็จสิ้นแล้ว
+* แก้ไขบัคแท็กส่งออก Google Sheet
+* แก้ไจบัครายการในกำหนดการ
 
 
-- Yearly credit-card summary.
+## 8.10.1 - 25 Jul 2022
+### Added
+* สรุปรายเดือนรองรับบัตรเครดิต
+* สรุปรายปีรองรับบัตรเครดิต
 
-8.9.721 Jul 2022
-- Improve transfer across accounts and currency.
+## 8.9.7 - 21 Jul 2022
+### Improved
+* ปรับปรุงการโอนเงินระหว่างบัญชี
 
-- Fixed bug category display.
+### Fixed
+* แก้ไขบัคการแสดงหมวดหมู่
 
-8.9.313 Jul 2022
-- Fixed bug sub-category summary.
+## 8.9.3 - 13 Jul 2022
+### Fixed
+* แก้บัคสรุปหมยวดหมู่ย่อย
 
-8.9.112 Jul 2022
-- Cash movement.
-
-- Daily sub-category summary.
-
-- Weekly sub-category summary.
-
-- Monthly sub-category summary.
-
-- Yearly sub-category summary.
+## 8.9.1 - 12 Jul 2022
+### Added
+* ความเคลื่อนไหวเงินสด
+* สรุปหมวดหมู่ย่อย รายวัน/รายสัปดาห์/รายเดือน/รายปี
 
 ## 8.8.2 - 3 Jul 2022
 ### Added
